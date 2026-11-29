@@ -1,4 +1,4 @@
-//alert("Welcome to Mellow Café!");
+alert("Welcome to Mellow Café!");
 console.log("Mellow Café is ready!");
 let cart = [];
 let cartItems = document.querySelector("#cart-items");
@@ -127,4 +127,22 @@ menuToggle.addEventListener("click", function () {
     } else {
         navbar.style.display = "flex";
     }
+});
+
+// Contact Form
+const contactForm = document.querySelector("#cafe-contact-form");
+
+contactForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    if (!contactForm.checkValidity()) {
+        contactForm.reportValidity();
+        return;
+    }
+
+    alert("پیام شما با موفقیت ثبت شد. از همراهی شما سپاسگزاریم!");
+
+    contactForm.reset();
+
 });
