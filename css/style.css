@@ -1215,7 +1215,7 @@ header h1 {
 /* تنظیم جای دکمه در موبایل */
 @media screen and (max-width: 600px) {
     .hero-contact-button {
-        top: 54%;
+        top: 50%;
         left: 30%;
         right: auto;
         transform: translate(-50%, -50%);
