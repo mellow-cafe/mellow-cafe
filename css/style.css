@@ -7,14 +7,14 @@ body {
     padding: 0;
     direction: rtl;
     font-family: Arial, sans-serif;
-    background-color: #faf9f4;
+    background-color: #eeeee4;
     color: #403b2e;
 }
 
 header {
     background-color: #879477;
     color: white;
-    padding: 5px 20px;
+    padding: 30px 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -28,7 +28,6 @@ header h1 {
     left: 50%;
     transform: translateX(-50%);
     margin: 0;
-}
 }
 
 .menu-toggle {
@@ -79,45 +78,17 @@ header h1 {
     color: #656b35;
 }
 
-.hero-image {
-    position: relative;
-    width: 100%;
-    height: calc(100vh - 56px);
-}
 
-.hero-image img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
+
+
 
 /* Welcome Text on Banner */
 
-.hero-welcome {
-    position: absolute;
-    top: 38%;
-    right: 39%;
-    transform: translate(-50%, -50%);
-    color: #544628;
-    text-align: right;
-    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
-    z-index: 3;
-}
 
-.hero-welcome h2 {
-    font-size: 32px;
-    margin-bottom: 15px;
-}
 
-.hero-welcome p {
-    font-size: 18px;
-     top: 38%;
-    right: 39%;
-    transform: translate(-50%, -50%);
-    color: #544628;
-    
-}
+
+
+
 
 /* =========================
    General Sections
@@ -396,7 +367,7 @@ p {
   direction: rtl;
   width: 100%;
   padding: 90px 20px;
-  background: #f7f4ef;
+  background-color: transparent;
   box-sizing: border-box;
   font-family: inherit;
 }
@@ -479,15 +450,15 @@ p {
 
 .contact-detail p {
   color: #887c70;
-  font-size: 13px;
+  font-size: 15px;
   margin: 0;
 }
 
 .contact-note {
-  margin-top: 38px;
-  padding: 18px;
+  margin-top: 50px;
+  padding: 20px;
   background: #eee7de;
-  border-right: 3px solid #987452;
+  border-right: 4px solid #403B2E;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -499,8 +470,8 @@ p {
 }
 
 .contact-note p {
-  color: #6d5949;
-  font-size: 12px;
+  color: #f8f7f5;
+  font-size: 18px;
   line-height: 1.9;
   margin: 0;
 }
@@ -632,9 +603,6 @@ p {
 
 .contact-submit:hover .submit-arrow {
   transform: translateX(-5px);
-}
-
-
 }
 
 /* ===== Cafe Contact Refinement ===== */
@@ -797,13 +765,25 @@ p {
 }
 
 .contact-note {
-  background: #e6dbce;
-  border-right-color: #967555;
+  background:#879477;
+  border-right-color: #403B2E;
 }
 
 .contact-note p,
 .contact-detail p {
-  color: #78695c;
+  color: #f3f2f2;
+  
+}
+/* نوشته داخل نوار قهوه‌ات را بنوش */
+.contact-note p {
+    color: #ffffff;
+    font-size: 18px;
+}
+
+/* نوشته‌های آدرس، شماره تماس و ساعت کاری */
+.contact-detail p {
+    color: #967255;
+    font-size: 16px;
 }
 
 /* عنوان‌ها */
@@ -840,48 +820,33 @@ footer p {
 
 /* Hero Contact Button */
 
-.hero-image {
-    position: relative;
-}
 
-.hero-contact-button {
+.header-logo {
+    width: 65px;
+    height: 42px;
     position: absolute;
-    top: 49%;
-    left: 28%;
-    transform: translate(-50%, -50%);
-    background-color: #a08850;
-    color: #403b2e;
-    padding: 8px 25px;
-    border-radius: 30px;
-    text-decoration: none;
-    font-size: 25px;
-    font-weight: bold;
-    white-space: nowrap;
-    transition: 0.3s ease;
-}
-
-.hero-contact-button:hover {
-    background-color: #656b35;
-}
-
-.header-logo {
-    width: 105px;
-    height: 50px;
-    object-fit: contain;
-    margin: 0;
-}
-.header-logo {
-    order: 3;
-}
-
-header h1 {
-    order: 2;
+    left: 12px;
+    right: auto;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
 }
 
 .menu-toggle {
-    order: 1;
+    position: absolute;
+    right: 12px;
+    left: auto;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
 }
 
+header h1 {
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    white-space: nowrap;
+}
 .cart-section {
     margin: 20px auto;
     padding: 18px 25px;
@@ -977,25 +942,108 @@ header h1 {
 }
 
 
+
 /* =================================
    RESPONSIVE DESIGN - MELLOW CAFE
    ================================= */
 
-/* ---------- لپ‌تاپ و تبلت ---------- */
-@media screen and (max-width: 1024px) {
+
+/* =================================
+   تنظیمات اصلی بنر
+   ================================= */
+
+.hero-image {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* نوشته روی بنر */
+.hero-welcome {
+    position: absolute;
+    top: 40%;
+    right: 39%;
+    left: auto;
+    width: auto;
+    transform: translate(-50%, -50%);
+    color: #544628;
+    text-align: right;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    z-index: 3;
+}
+
+.hero-welcome h2 {
+    font-size: clamp(18px, 2.5vw, 32px);
+    margin-bottom: 12px;
+}
+
+.hero-welcome p {
+    position: static;
+    transform: none;
+    color: #544628;
+    font-size: clamp(13px, 1.5vw, 15px);
+}
+
+/* دکمه روی بنر */
+.hero-contact-button {
+    position: absolute;
+    top: 59%;
+    left: 30%;
+    right: auto;
+    transform: translate(-50%, -50%);
+    background-color: #a08850;
+    color: #403b2e;
+    padding: clamp(7px, 1vw, 12px) clamp(12px, 2vw, 25px);
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: clamp(13px, 2vw, 25px);
+    font-weight: bold;
+    white-space: nowrap;
+    transition: 0.3s ease;
+    z-index: 4;
+}
+
+.hero-contact-button:hover {
+    background-color: #656b35;
+}
+
+
+/* =================================
+   لپ‌تاپ
+   ================================= */
+
+@media screen and (min-width: 1200px) {
 
     .hero-image {
-        height: 60vh;
+        height: calc(100vh - 60px);
     }
 
-    .menu-section h2 {
-        padding-right: 20px;
+    .hero-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
     }
 
 }
 
-/* ---------- تبلت: دو کارت در هر ردیف ---------- */
-@media screen and (min-width: 601px) and (max-width: 1024px) {
+
+/* =================================
+   تبلت
+   ================================= */
+
+@media screen and (min-width: 601px) and (max-width: 1199px) {
+
+    .menu-section h2 {
+        padding-right: 20px;
+    }
 
     .menu-container {
         display: grid;
@@ -1010,7 +1058,11 @@ header h1 {
 
 }
 
-/* ---------- موبایل: یک کارت در هر ردیف ---------- */
+
+/* =================================
+   موبایل
+   ================================= */
+
 @media screen and (max-width: 600px) {
 
     header {
@@ -1032,32 +1084,6 @@ header h1 {
         font-size: 18px;
         white-space: nowrap;
         max-width: calc(100% - 145px);
-    }
-
-    .hero-image {
-        height: 55vh;
-    }
-
-    .hero-welcome {
-        right: 50%;
-        width: 90%;
-        transform: translate(50%, -50%);
-        text-align: center;
-    }
-
-    .hero-welcome h2 {
-        font-size: 21px;
-    }
-
-    .hero-welcome p {
-        font-size: 14px;
-    }
-
-    .hero-contact-button {
-        font-size: 14px;
-        padding: 10px 20px;
-        left: 50%;
-        white-space: nowrap;
     }
 
     .menu-section {
@@ -1126,9 +1152,18 @@ header h1 {
         font-size: 16px;
     }
 
+    /* جای نوشته روی بنر */
+    .hero-welcome {
+        right: 18%;
+    }
+
 }
 
-/* ---------- موبایل‌های خیلی کوچک ---------- */
+
+/* =================================
+   موبایل‌های خیلی کوچک
+   ================================= */
+
 @media screen and (max-width: 400px) {
 
     .header-logo {
@@ -1139,276 +1174,23 @@ header h1 {
         font-size: 16px;
     }
 
-    .hero-welcome h2 {
-        font-size: 19px;
-    }
-
     .contact-form-wrapper {
         padding: 18px 14px;
     }
 
 }
-/* ===== HERO BANNER RESPONSIVE FIX ===== */
-
-/* تبلت */
-@media screen and (min-width: 601px) and (max-width: 1024px) {
-
-    .hero-image {
-        width: 100%;
-        height: 60vh;
-        overflow: hidden;
-    }
-
-    .hero-image img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        object-position: center;
-    }
-
-    .hero-welcome {
-        right: 39%;
-        top: 38%;
-        transform: translate(-50%, -50%);
-    }
-
+/* تنظیم جای دکمه در لپ‌تاپ و تبلت */
+@media screen and (min-width: 601px) {
     .hero-contact-button {
-        left: 28%;
-        top: 49%;
-        transform: translate(-50%, -50%);
-    }
-}
-
-/* موبایل */
-@media screen and (max-width: 600px) {
-
-    .hero-image {
-        width: 100%;
-        height: 55vh;
-        overflow: hidden;
-    }
-
-    .hero-image img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        object-position: center;
-    }
-
-    .hero-welcome {
-        top: 38%;
-        right: 50%;
-        width: 90%;
-        transform: translate(50%, -50%);
-        text-align: center;
-    }
-
-    .hero-contact-button {
-        top: 65%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        white-space: nowrap;
-    }
-}
-
-/* ===== MELLOW CAFE HERO RESPONSIVE ===== */
-
-/* تنظیمات پایه بنر */
-.hero-image {
-    position: relative;
-    width: 100%;
-    height: calc(100vh - 56px);
-    overflow: hidden;
-}
-
-.hero-image img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-}
-
-/* تبلت */
-@media screen and (min-width: 601px) and (max-width: 1024px) {
-
-    .hero-image {
-        height: 60vh;
-    }
-
-    .hero-welcome {
-        top: 38%;
-        right: 39%;
-        width: auto;
-        transform: translate(-50%, -50%);
-        text-align: right;
-    }
-
-    .hero-welcome h2 {
-        font-size: 27px;
-    }
-
-    .hero-welcome p {
-        font-size: 16px;
-    }
-
-    .hero-contact-button {
-        top: 49%;
-        left: 28%;
-        transform: translate(-50%, -50%);
-        font-size: 20px;
-    }
-}
-
-/* موبایل */
-@media screen and (max-width: 600px) {
-
-    .hero-image {
-        height: 55vh;
-        min-height: 300px;
-        max-height: 450px;
-    }
-
-    .hero-image img {
-        object-fit: cover;
-        object-position: center;
-    }
-
-    .hero-welcome {
-        top: 38%;
-        right: 50%;
-        width: 90%;
-        transform: translate(50%, -50%);
-        text-align: center;
-    }
-
-    .hero-welcome h2 {
-        font-size: 21px;
-        margin-bottom: 10px;
-    }
-
-    .hero-welcome p {
-        font-size: 14px;
-    }
-
-    .hero-contact-button {
-        top: 65%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        font-size: 14px;
-        padding: 10px 20px;
-        white-space: nowrap;
-    }
-}
-
-/* موبایل کوچک */
-@media screen and (max-width: 400px) {
-
-    .hero-welcome h2 {
-        font-size: 18px;
-    }
-
-    .hero-welcome p {
-        font-size: 13px;
-    }
-
-    .hero-contact-button {
-        font-size: 13px;
-        padding: 9px 18px;
-    }
-}
-
-.contact-note {
-    background: #879477;
-}
-
-.contact-note p,
-.contact-note span {
-    color: #ffffff;
-}
-.contact-note p {
-    font-size: 16px;
-    line-height: 2;
-}
-/* نمایش کامل عکس بنر در موبایل */
-
-@media screen and (max-width: 600px) {
-
-    .hero-image {
-        width: 100%;
-        height: auto;
-        min-height: 0;
-        max-height: none;
-        overflow: hidden;
-    }
-
-    .hero-image img {
-        width: 100%;
-        height: auto;
-        object-fit: contain;
-        display: block;
-    }
-
-}
-/* اصلاح چیدمان نوشته و دکمه بنر در موبایل */
-@media screen and (max-width: 600px) {
-
-    .hero-welcome {
-        top: 38%;
-        right: 50%;
-        left: auto;
-        width: 90%;
-        transform: translate(50%, -50%);
-        text-align: center;
-    }
-
-    .hero-welcome p {
-        position: static;
-        top: auto;
+        top: 51%;
+        left: 30%;
         right: auto;
-        left: auto;
-        width: 100%;
-        transform: none;
-        text-align: center;
-        margin: 8px 0 0;
-        font-size: 14px;
-    }
-
-    .hero-contact-button {
-        left: 50%;
-        top: 65%;
         transform: translate(-50%, -50%);
     }
-
 }
-/* هماهنگ‌سازی نوشته و دکمه بنر در تبلت و موبایل */
-@media screen and (max-width: 1024px) {
-
-    .hero-welcome {
-        top: 38%;
-        right: 50%;
-        left: auto;
-        width: 90%;
-        transform: translate(50%, -50%);
-        text-align: center;
-    }
-
-    .hero-welcome h2 {
-        text-align: center;
-    }
-
-    .hero-welcome p {
-        position: static;
-        width: 100%;
-        margin: 8px 0 0;
-        transform: none;
-        text-align: center;
-    }
-
-    .hero-contact-button {
-        left: 50%;
-        top: 65%;
-        transform: translate(-50%, -50%);
-    }
-
+.cafe-contact {
+    background-color: transparent !important;
+}
+#home {
+    scroll-margin-top: 60px;
 }
